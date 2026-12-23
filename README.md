@@ -17,10 +17,10 @@
 
 ### ⚡ About Me
 
-- 🎓 Final-year **B.Sc. in Information Systems** @ **UCSC** *(2024–2027)*
-- 💼 **Engineering Intern (Business Analyst)** · Agile Scrum & Capital Markets
+- 🎓 Final-year **B.Sc. in Information Systems** @ **UCSC** 
+- 💼 **Engineering Intern (Business Analyst)** 
 - 🎯 Focused on **Requirement Elicitation, BRDs, User Stories & Delivery**
-- 🏆 **President**, Rotaract Club of UCSC *(2026/27)* · Karate Team Captain *(Freshers 2024)*
+- 🏆 **President**, Rotaract Club of UCSC *(2026/27)* 
 
 ---
 
