@@ -1,18 +1,17 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=shamil-shiraj&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188173943%3Fu%3Db2d6a390a808996d634b92541f07f1692ae0a120%26v%3D4" alt="shamil-shiraj hero visual" />
-</p>
+<!-- ==================== HEADER ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=180&section=header&text=Shamil%20Shiraj&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Business%20Analyst%20Intern%20%C2%B7%20IS%20Undergraduate%20%40%20UCSC&descAlignY=62&descSize=18" width="100%" />
 
-<p align="center">
-  <b>Shamil Shiraj</b> · Business Analyst Intern · IS Undergraduate @ UCSC
-  <br/>
-  <sub><i>Turning requirements into practical digital solutions.</i></sub>
-</p>
+  <p>
+    <i>Turning requirements into practical digital solutions.</i>
+  </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shamil-shiraj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:shamilshiraj01@gmail.com"><img src="https://img.shields.io/badge/Email-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/shamil-shiraj"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+  <p>
+    <a href="https://www.linkedin.com/in/shamil-shiraj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="mailto:shamilshiraj01@gmail.com"><img src="https://img.shields.io/badge/Email-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+    <a href="https://github.com/shamil-shiraj"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
+  </p>
+</div>
 
 ---
 
@@ -28,7 +27,7 @@
 ### 🛠️ Tech & Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,php,react,nextjs,nodejs,laravel,tailwind,mysql,mongodb,git,figma,vercel&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,js,php,react,nextjs,nodejs,laravel,tailwind,mysql,mongodb,git,figma,vercel&theme=dark" />
 </p>
 
 <p align="center">
@@ -44,10 +43,11 @@
 ### 🚀 Featured Projects
 
 <details>
-<summary><b>💸 HashTheCash</b> · React Native · Expo</summary>
+<summary><b>💸 HashTheCash</b> · TypeScript · React Native · Expo</summary>
 
-Cross-platform personal finance & expense tracking mobile app built with smooth charts and OTA updates.<br/>
-<code>React Native</code> <code>Expo</code> <code>EAS Build</code>
+Cross-platform personal finance & expense tracking app (mobile & web) featuring a Sri Lankan bank SMS parser, monthly budgets, interactive doughnut charts, dark mode, and OTA updates.<br/>
+<code>TypeScript</code> <code>React Native</code> <code>Expo</code> <code>EAS Build</code><br/>
+[View repository](https://github.com/Shamil-Shiraj/hashthecash)
 </details>
 
 <details>
@@ -85,24 +85,15 @@ First group project at UCSC for IS1207 – Internet and Web Technologies.<br/>
 [View repository](https://github.com/Shamil-Shiraj/StockMate)
 </details>
 
-<p align="center"><sub><i>* Some client and internal projects are kept private.</i></sub></p>
+<p align="center"><sub><i>* Working across 11 repositories in total (several client & internal projects are private).</i></sub></p>
 
 ---
 
 ### 📊 Stats & Activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=shamil-shiraj&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188173943%3Fu%3Db2d6a390a808996d634b92541f07f1692ae0a120%26v%3D4" alt="shamil-shiraj stats visual" />
+  <img height="155em" src="https://github-readme-stats.vercel.app/api?username=shamil-shiraj&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=00d4ff" />
+  <img height="155em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamil-shiraj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" />
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=shamil-shiraj&theme=neon" alt="shamil-shiraj contribution activity" />
-</p>
-
----
-
-### 📫 Connect
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=shamil-shiraj&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188173943%3Fu%3Db2d6a390a808996d634b92541f07f1692ae0a120%26v%3D4" alt="shamil-shiraj social visual" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:1f6feb,100:0d1117&height=90&section=footer" width="100%" />
